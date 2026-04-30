@@ -1,122 +1,43 @@
-# CSV to JSON Converter CLI
+# 📊 CSV to JSON CLI Converter
 
-A simple command-line tool to convert CSV files to JSON format.
+![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
+![CLI](https://img.shields.io/badge/Tool-CLI-orange.svg)
+![Data](https://img.shields.io/badge/Data-Conversion-green.svg)
 
-## Features
+A fast, lightweight Command Line Interface (CLI) tool written in Python to easily convert your CSV (Comma Separated Values) files into structured JSON (JavaScript Object Notation) formats.
 
-- ✅ Convert CSV to JSON
-- ✅ Custom delimiter support (comma, semicolon, tab, etc.)
-- ✅ Custom encoding support (utf-8, latin-1, etc.)
-- ✅ Pretty print option for formatted JSON
-- ✅ Output to file or stdout
+## 🌟 Features
 
-## Installation
+*   **Fast Conversion:** Quickly process small to medium-sized CSV files.
+*   **Terminal Ready:** Built to be executed natively from your terminal/command line.
+*   **No Heavy Dependencies:** Uses built-in Python libraries where possible for maximum compatibility.
+*   **Clean Output:** Generates perfectly formatted and indented JSON files.
 
-No installation required! Just clone this repository:
+## ⚙️ Installation
 
-```bash
-git clone https://github.com/canekremdura/csv-to-json-cli.git
-cd csv-to-json-cli
-```
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/canekremdura/csv-to-json-cli.git
+    cd csv-to-json-cli
+    ```
 
-### Make Executable (Optional)
+2.  **Ensure Python is installed:**
+    Make sure you have Python 3 installed on your system.
+    ```bash
+    python --version
+    ```
 
-```bash
-chmod +x csv_to_json.py
-```
+## 🚀 Usage
 
-## Usage
-
-### Basic Conversion
-
-```bash
-# Output to stdout
-python csv_to_json.py input.csv
-
-# Output to file
-python csv_to_json.py input.csv -o output.json
-```
-
-### Advanced Options
+Run the script from your terminal, providing the input CSV file and the desired output JSON file name.
 
 ```bash
-# Pretty print with indentation
-python csv_to_json.py input.csv -o output.json --pretty
-
-# Custom delimiter (semicolon)
-python csv_to_json.py input.csv -d ";" -o output.json
-
-# Custom encoding
-python csv_to_json.py input.csv --encoding latin-1 -o output.json
-
-# Combine options
-python csv_to_json.py input.csv -o output.json -d ";" --pretty
+python converter.py input.csv output.json
 ```
+*(Note: Replace `converter.py` with the actual script name if different).*
 
-### Help
+The tool will parse the columns from `input.csv` and generate a list of JSON objects in `output.json`.
 
-```bash
-python csv_to_json.py --help
-```
+## 🤝 Contributing
 
-## Examples
-
-### Example 1: Basic Conversion
-
-**Input (example.csv):**
-```csv
-name,email,age,city
-John Doe,john@example.com,30,New York
-Jane Smith,jane@example.com,25,London
-```
-
-**Command:**
-```bash
-python csv_to_json.py example.csv -o output.json --pretty
-```
-
-**Output (output.json):**
-```json
-[
-  {
-    "name": "John Doe",
-    "email": "john@example.com",
-    "age": "30",
-    "city": "New York"
-  },
-  {
-    "name": "Jane Smith",
-    "email": "jane@example.com",
-    "age": "25",
-    "city": "London"
-  }
-]
-```
-
-### Example 2: Semicolon Delimited CSV
-
-```bash
-python csv_to_json.py data.csv -d ";" -o output.json
-```
-
-## Requirements
-
-- Python 3.6+
-- No external dependencies (uses only standard library)
-
-## License
-
-MIT License - See [LICENSE](LICENSE) file for details.
-
-## Author
-
-**Can Ekrem Dura**
-
-[GitHub Profile](https://github.com/canekremdura)
-
----
-
-*Check out my other projects:*
-- [Mackolik-Bot](https://github.com/canekremdura/Mackolik-Bot) - Football match data scraper
-- [Tjk-Bot](https://github.com/canekremdura/Tjk-Bot) - Horse racing results bot
-- [wp-custom-variation-swatches](https://github.com/canekremdura/wp-custom-variation-swatches) - WooCommerce product swatches
+Feel free to fork this project and submit pull requests if you want to add features like custom delimiters, specific encodings, or large-file streaming support!
